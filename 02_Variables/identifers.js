@@ -50,8 +50,8 @@ console.log(name1); // korgal
 
 //fullName, phoneNumber,full_address,street1, street2
 
-Unicode Identifiers (Yes, JavaScript supports them!)
-JavaScript allows Unicode characters in identifiers. So you can use characters from other languages too.
+// Unicode Identifiers (Yes, JavaScript supports them!)
+// JavaScript allows Unicode characters in identifiers. So you can use characters from other languages too.
 var π = 3.14;
 console.log(π); // 3.14
 
