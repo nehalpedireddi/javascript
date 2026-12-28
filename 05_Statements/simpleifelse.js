@@ -6,4 +6,5 @@ if (condition) {
 } else {
     console.log("I AM FALSE");
 }
-}balaji();
+}
+balaji();
