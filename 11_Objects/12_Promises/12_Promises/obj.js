@@ -29,4 +29,4 @@ const level4 = {
 }
 console.log(level4); // , { depth: null });
 
-console.dir(level4, { depth: 3 });
+console.dir(level4, { depth: 3 });  
